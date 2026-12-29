@@ -58,21 +58,21 @@ h1{font-size:clamp(42px,6.6vw,118px);line-height:.94;max-width:11ch}
 <div><p>1997'den beri Lapseki'de, deniz kıyısında: çipura, levrek, granyöz ve kalkan için yılda 39 milyon yavru lisanslı kapasite.</p><a class="btn" href="#iletisim">Teklif isteyin</a></div></section>
 
 <style>
-.sp{min-height:135vh;display:flex;align-items:center;padding:0 var(--g)}
-.sp article{width:min(460px,40vw)}.sp:nth-of-type(even) article{margin-left:auto}
-.sp h2{font-size:clamp(46px,7vw,112px)}.sp i{display:block;margin:12px 0 18px;color:var(--foam);font-size:20px}
-.sp ul{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid #ffffff70}.sp li{padding:13px 0;border-bottom:1px solid #ffffff70;font-weight:650;font-size:19px}
-@media(max-width:800px){.sp{align-items:flex-end;padding-bottom:9vh;min-height:120vh}.sp article,.sp:nth-of-type(even) article{width:100%;margin:0}}
+.sp{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:100px var(--g) 50px}
+.sp article{width:min(470px,38vw);border-bottom:1px solid #ffffff60}
+.sp button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;padding:14px 0;color:#a9c6ee;transition:color .25s}.sp button:hover,.sp .on button{color:#fff}.sp button:focus-visible{outline:3px solid #fff}
+.sp h2{font-size:clamp(32px,4.4vw,70px)}.sp article>div{display:none;padding-bottom:22px}.sp .on>div{display:block}.sp i{display:block;margin-bottom:8px;color:var(--foam)}
+@media(max-width:800px){.sp{justify-content:flex-end;padding-bottom:30px}.sp article{width:100%}.sp button{padding:9px 0}.sp p{font-size:16px}.sp article>div{padding-bottom:14px}}
 </style>
-<div id="urunler">
-<section class="sp" data-s="1"><article><h2>Çipura</h2><i lang="la">Sparus aurata</i><p>Gözlerinin arasındaki altın sarısı bantla tanınır. Büyük boyu alyanak olarak bilinir.</p><ul><li>Çipura yavrusu</li><li>Çipura (alyanak)</li></ul></article></section>
-<section class="sp" data-s="2"><article><h2>Levrek</h2><i lang="la">Dicentrarchus labrax</i><p>İnce uzun gövdeli, gümüş renkli bir Akdeniz balığı. Çipurayla birlikte üretimimizin temelidir.</p><ul><li>Levrek yavrusu</li><li>Levrek</li></ul></article></section>
-<section class="sp" data-s="3"><article><h2>Granyöz</h2><i lang="la">Argyrosomus regius</i><p>Kaya levreği adıyla da anılır. Çipura ve levrekten çok daha iri boylara ulaşabilir.</p><ul><li>Granyöz yavrusu</li><li>Granyöz</li></ul></article></section>
-<section class="sp" data-s="4"><article><h2>Kalkan</h2><i lang="la">Scophthalmus maximus</i><p>İki gözü aynı yanda olan yassı bir dip balığı. Kendi anaçlarımızdan üretiyoruz.</p><ul><li>Kalkan yavrusu</li><li>Kalkan</li></ul></article></section>
-</div>
+<section class="sp" id="urunler" data-s="1">
+<article class=on><h2><button id="tur1" aria-expanded="true">Çipura</button></h2><div><i lang="la">Sparus aurata</i><p>Gözlerinin arasındaki altın sarısı bantla tanınır. Yavru ve büyük boy (alyanak) olarak üretiyoruz.</p></div></article>
+<article><h2><button id="tur2" aria-expanded="false">Levrek</button></h2><div><i lang="la">Dicentrarchus labrax</i><p>İnce uzun gövdeli, gümüş renkli bir Akdeniz balığı. Yavru ve büyük boy olarak üretiyoruz.</p></div></article>
+<article><h2><button id="tur3" aria-expanded="false">Granyöz</button></h2><div><i lang="la">Argyrosomus regius</i><p>Kaya levreği adıyla da anılır, çok iri boylara ulaşabilir. Yavru ve büyük boy olarak üretiyoruz.</p></div></article>
+<article><h2><button id="tur4" aria-expanded="false">Kalkan</button></h2><div><i lang="la">Scophthalmus maximus</i><p>İki gözü aynı yanda olan yassı bir dip balığı. Yavru ve büyük boy olarak üretiyoruz.</p></div></article>
+</section>
 
 <style>
-#tesis{height:240vh;position:relative}
+#tesis{height:170vh;position:relative}
 .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .oct{opacity:.999;--q:calc(1 - var(--p,1));--x:calc(26% * var(--q));--y:calc(20% * var(--q));--c:calc(13vmin * var(--q));position:absolute;inset:0;background:linear-gradient(180deg,#0c0a3526 30%,#0c0a35e0 92%),url(ida-dosyalar/tesis.jpg) 34% 50%/cover;clip-path:polygon(calc(var(--x) + var(--c)) var(--y),calc(100% - var(--x) - var(--c)) var(--y),calc(100% - var(--x)) calc(var(--y) + var(--c)),calc(100% - var(--x)) calc(100% - var(--y) - var(--c)),calc(100% - var(--x) - var(--c)) calc(100% - var(--y)),calc(var(--x) + var(--c)) calc(100% - var(--y)),var(--x) calc(100% - var(--y) - var(--c)),var(--x) calc(var(--y) + var(--c)))}
 .over{position:absolute;inset:auto var(--g) 6vh;opacity:var(--o,1)}
@@ -84,44 +84,40 @@ h1{font-size:clamp(42px,6.6vw,118px);line-height:.94;max-width:11ch}
 <div class="over"><h2>Deniz kıyısında bir kuluçkahane</h2><dl><div><dt>tesis arazisi</dt><dd>30.000 m²</dd></div><div><dt>kapalı üretim alanı</dt><dd>7.000 m²</dd></div><div><dt>Kemiklialan, Lapseki</dt><dd>1997</dd></div></dl></div></div></section>
 
 <style>
-#uretim{position:relative;z-index:1;background:var(--deep)}
-.pan{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:flex-end;padding:0 var(--g) 7vh;isolation:isolate}
-.pan img{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;z-index:-2}
-.pan::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0c0a3566,#0c0a3500 35%,#0c0a35eb 88%)}
-.pan h2{font-size:clamp(44px,9.4vw,152px);line-height:.94}
-.pan .t{width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 60px}.pan p{font-size:clamp(17px,1.4vw,21px);max-width:40ch}
+#uretim{position:relative;z-index:1;background:var(--deep);display:flex;height:100vh;height:100svh;min-height:560px}
+.stg{position:relative;flex:1;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(18px,2vw,34px) 6vh;transition:flex .5s;isolation:isolate}.stg:hover{flex:1.7}
+.stg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.stg::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0c0a3540 40%,#0c0a35f2 82%)}
+.stg h2{font-size:clamp(28px,2.7vw,44px)}.stg p{margin-top:12px;font-size:17px;min-height:7.8em;max-width:34ch}
+@media(max-width:900px){#uretim{overflow-x:auto;scroll-snap-type:x mandatory;height:78svh}.stg,.stg:hover{flex:0 0 82vw;scroll-snap-align:start}.stg p{min-height:6.4em}}
 </style>
-<section id="uretim">
-<div class="pan"><img src="ida-dosyalar/yumurta.jpg" alt="Mikroskop altında bölünmeye başlamış balık yumurtaları"><div class="t"><h2>Yumurta</h2><p>Laboratuvarımızın mikroskobundan bir kare: bölünmeye başlamış balık yumurtaları. Dört türün anaçlarına da kendi tesisimizde bakıyoruz.</p></div></div>
-<div class="pan"><img src="ida-dosyalar/larva.jpg" alt="Çipura larva bölümündeki yuvarlak tanklar" loading="lazy"><div class="t"><h2>Larva</h2><p>Çipura ve levrek larvaları ayrı bölümlerde büyür. Canlı yemlerini de burada üretiriz: alg, rotifer ve artemia.</p></div></div>
-<div class="pan"><img src="ida-dosyalar/buyutme.jpg" alt="Mavi çatılı salonda sıralanmış ön büyütme havuzları" loading="lazy"><div class="t"><h2>Ön büyütme</h2><p>Yavrular sevkiyat boyuna gelene kadar bu havuzlarda kalır, sonra sevkiyat havuzlarına geçer.</p></div></div>
-<div class="pan"><img style="object-position:50% 100%" src="ida-dosyalar/havuz.jpg" alt="Yamaç eteğinde havalandırıcıların çalıştığı toprak havuzlar" loading="lazy"><div class="t"><h2>Toprak havuzlar</h2><p>Çipura, levrek, granyöz ve kalkanı ayrıca toprak havuzlarımızda yetiştiriyoruz.</p></div></div>
+<section id="uretim" aria-label="Üretim aşamaları" tabindex="0">
+<div class="stg"><img src="ida-dosyalar/yumurta.jpg" alt="Mikroskop altında bölünmeye başlamış balık yumurtaları"><h2>Yumurta</h2><p>Laboratuvarımızın mikroskobundan bir kare. Dört türün anaçlarına da kendi tesisimizde bakıyoruz.</p></div>
+<div class="stg"><img src="ida-dosyalar/larva.jpg" alt="Çipura larva bölümündeki yuvarlak tanklar" loading="lazy"><h2>Larva</h2><p>Canlı yemlerini de burada üretiriz: alg, rotifer ve artemia.</p></div>
+<div class="stg"><img src="ida-dosyalar/buyutme.jpg" alt="Mavi çatılı salonda sıralanmış ön büyütme havuzları" loading="lazy"><h2>Ön büyütme</h2><p>Yavrular sevkiyat boyuna gelene kadar bu havuzlarda kalır.</p></div>
+<div class="stg"><img src="ida-dosyalar/havuz.jpg" alt="Yamaç eteğinde havalandırıcıların çalıştığı toprak havuzlar" loading="lazy" style="object-position:35% 100%"><h2>Toprak havuzlar</h2><p>Dört türü ayrıca toprak havuzlarımızda yetiştiriyoruz.</p></div>
 </section>
 
 <style>
-#sevkiyat{position:relative;z-index:2;background:#d8dbe5;color:var(--navy);padding-top:clamp(80px,11vw,170px)}
-#sevkiyat h2{padding:0 var(--g);font-size:clamp(44px,9.4vw,152px);line-height:.94;max-width:12ch;position:relative;z-index:1}
-#sevkiyat>img{width:100%;margin-top:-5vw;-webkit-mask:linear-gradient(#0000,#000 24%);mask:linear-gradient(#0000,#000 24%)}
-.ship{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--navy);color:#fff}.ship img{width:100%;height:100%;object-fit:cover;min-height:340px}
-.ship>div{padding:clamp(44px,6vw,100px) var(--g);display:grid;gap:30px;align-content:center}.ship p{margin-top:8px;color:var(--foam)}
-@media(max-width:800px){.ship{grid-template-columns:minmax(0,1fr)}#sevkiyat>img{margin-top:0;height:62vw;object-fit:cover;object-position:30% 50%}}
+#sevkiyat{position:relative;z-index:2;background:#d8dbe5;color:var(--navy);padding:clamp(60px,7vw,110px) var(--g)}
+.two{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;margin-top:40px}.two figure{margin:0}.two img{width:100%;height:clamp(230px,33vw,500px);object-fit:cover}.two figcaption{padding-top:14px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="sevkiyat"><h2>Karadan, denizden, canlı</h2><img src="ida-dosyalar/gemi.jpg" alt="Denizde seyreden mavi sevkiyat gemisi Fish Fry 7" loading="lazy">
-<div class="ship"><img src="ida-dosyalar/tir.jpg" alt="Üzerinde canlı balık tankları olan kırmızı İda Gıda tırı" loading="lazy"><div><div><h3>Sevkiyat havuzları</h3><p>Yola çıkacak yavruların toplandığı bölüm.</p></div><div><h3>Sevkiyat kamyonları</h3><p>Tanklı tırlarla karayolundan canlı teslimat.</p></div><div><h3>Sevkiyat gemisi</h3><p>Deniz yoluyla canlı balık taşıma.</p></div></div></div></section>
+<section id="sevkiyat"><h2>Karadan, denizden, canlı</h2><div class="two">
+<figure><img src="ida-dosyalar/gemi.jpg" alt="Denizde seyreden mavi sevkiyat gemisi Fish Fry 7" loading="lazy"><figcaption><h3>Sevkiyat gemisi</h3>Deniz yoluyla canlı balık taşıma.</figcaption></figure>
+<figure><img src="ida-dosyalar/tir.jpg" alt="Üzerinde canlı balık tankları olan kırmızı İda Gıda tırı" loading="lazy" style="object-position:20% 50%"><figcaption><h3>Sevkiyat kamyonları</h3>Tanklı tırlarla karayolundan canlı teslimat.</figcaption></figure></div></section>
 
 <style>
-#belgeler{position:relative;z-index:2;background:#fff;color:var(--navy);padding:clamp(70px,9vw,150px) var(--g)}
-#belgeler ul{list-style:none;margin:48px 0 0;padding:0;border-bottom:2px solid var(--navy)}#belgeler li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px 40px;align-items:center;padding:30px 0;border-top:2px solid var(--navy)}
-#belgeler h3{font-size:clamp(24px,3vw,42px)}
-@media(max-width:700px){#belgeler li{grid-template-columns:minmax(0,1fr)}}
+#belgeler{position:relative;z-index:2;background:#fff;color:var(--navy);padding:clamp(50px,5vw,80px) var(--g)}
+#belgeler h2{font-size:clamp(28px,3vw,44px)}#belgeler ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px}#belgeler li{border-top:2px solid var(--navy);padding-top:16px}#belgeler p{margin-top:8px;font-size:16px}
+@media(max-width:800px){#belgeler ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="belgeler"><h2>Belgelerimiz</h2><ul>
-<li><h3>Su Ürünleri Yetiştiricilik Belgesi</h3><p>T.C. Tarım ve Orman Bakanlığı, belge no 17‑12. Kemiklialan kuluçkahanesi.</p></li>
+<li><h3>Su Ürünleri Yetiştiricilik Belgesi</h3><p>T.C. Tarım ve Orman Bakanlığı, belge no 17‑12.</p></li>
 <li><h3>GLOBALG.A.P.</h3><p>İyi tarım uygulamaları için uluslararası üretim standardı.</p></li>
-<li><h3>Üniversite teşekkür belgesi</h3><p>Çanakkale Onsekiz Mart Üniversitesi Deniz Bilimleri ve Teknolojisi Fakültesi'ne katkılarımız için.</p></li></ul></section>
+<li><h3>Üniversite teşekkür belgesi</h3><p>Çanakkale Onsekiz Mart Üniversitesi Deniz Bilimleri ve Teknolojisi Fakültesi.</p></li></ul></section>
 
 <style>
-#iletisim{padding:76vh var(--g) 50px}
+#iletisim{padding:58vh var(--g) 50px}
 .big{display:inline-block;font-size:clamp(34px,7.6vw,124px);font-weight:750;font-stretch:112%;letter-spacing:-.03em;line-height:1.05;text-decoration:none;margin:18px 0 44px;white-space:nowrap}.big:hover{color:var(--foam)}
 #iletisim h2{font-size:clamp(26px,3vw,44px)}
 .con{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;border-top:1px solid #ffffff80;padding-top:26px;margin:0}.con dt{font-weight:750;margin-bottom:6px}.con dd{margin:0;font-size:17px;overflow-wrap:anywhere}.con a{display:inline-block;padding:5px 0}
@@ -143,15 +139,21 @@ const $=i=>document.getElementById(i),hd=$('hd'),mb=$('mbtn'),mn=$('menu');
 const setM=o=>{mn.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Kapat':'Menü'};
 mb.addEventListener('click',()=>setM(!mn.classList.contains('open')));mn.addEventListener('click',()=>setM(false));
 addEventListener('keydown',e=>{if(e.key==='Escape')setM(false)});
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,tes=$('tesis'),pans=[...document.querySelectorAll('.pan')];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,tes=$('tesis'),pans=[];
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 let state=0,depth=0;const secs=[...document.querySelectorAll('[data-s]')];
-const onScroll=()=>{const H=innerHeight;hd.classList.toggle('on',scrollY>H*.7);depth=clamp(scrollY/(H*7),0,1);
- const r=tes.getBoundingClientRect(),p=clamp((H*.25-r.top)/(H*1.05),0,1),e=p*p*(3-2*p);
+const onScroll=()=>{const H=innerHeight;hd.classList.toggle('on',scrollY>H*.7);depth=clamp(scrollY/(H*4),0,1);
+ const r=tes.getBoundingClientRect(),p=clamp((H*.3-r.top)/(H*.88),0,1),e=p*p*(3-2*p);
  if(!calm){tes.style.setProperty('--p',e);tes.style.setProperty('--o',clamp((p-.72)/.28,0,1));
   for(const n of pans){const t=n.getBoundingClientRect().top;n.firstChild.style.transform=`translateY(${-clamp(1-t/H,0,1)*10}%)`}}
  for(const s of secs){const b=s.getBoundingClientRect();if(b.top<H*.55&&b.bottom>H*.55)state=+s.dataset.s}};
 addEventListener('scroll',onScroll,{passive:true});
+
+// Tür seçici: tıklayınca sürü o balığa dönüşür, dokunulana kadar kendiliğinden ilerler
+const ur=$('urunler'),tur=[...ur.children];let otoTur=0;
+const sec=k=>{tur.forEach((a,i)=>{a.classList.toggle('on',i===k);a.querySelector('button').setAttribute('aria-expanded',i===k)});ur.dataset.s=k+1;onScroll()};
+tur.forEach((a,i)=>a.querySelector('button').addEventListener('click',()=>{clearInterval(otoTur);sec(i);if(calm)dispatchEvent(new Event('scroll'))}));
+if(!calm)otoTur=setInterval(()=>{if(state===+ur.dataset.s&&!document.hidden)sec(state%4)},6000);
 
 // Balık şekilleri: 340x170 tuval, [yol, renk] ; renk yoksa siler
 const P=(d,c)=>[new Path2D(d),c],C=(x,y,r,c)=>{const p=new Path2D;p.arc(x,y,r,0,7);return[p,c]},L=(d,w,c)=>[new Path2D(d),c,w];
@@ -211,9 +213,9 @@ const goal=(i,s,t)=>{const a=S[i*4],b=S[i*4+1],c=S[i*4+2],n=S[i*4+3],mob=W<800;
   const l=.52+.48*(z*.5+.5);const f=(z+1)/2;T[2]=.20+.72*f;T[3]=.46+.50*f;T[4]=.80+.20*f;T[5]=1+z*.35;return}
  if(s===5){// serbest akış
   const sp=W*(.05+.06*b);T[0]=W*1.1-((a*W*1.3+t*sp)%(W*1.25));T[1]=H*(.08+.84*c)+Math.sin(T[0]/W*7+b*3+t*.3)*H*.07;const l=.45+.5*b;T[2]=l*.75;T[3]=l*.9;T[4]=l;T[5]=.7+b*.6;return}
- const p=pts[s],k=i*5,right=s===1||s===3;let w,cx,cy;
- if(s===6){w=Math.min(W*1.02,H*1.15);cx=W*.5;cy=conY+H*.44}
- else{w=mob?Math.min(W*1.0,H*.72):Math.min(W*.62,H*1.35);cx=mob?W*.5:right?W*.695:W*.31;cy=mob?H*.32:H*.5}
+ const p=pts[s],k=i*5,right=true;let w,cx,cy;
+ if(s===6){w=Math.min(W*1.02,H*.95);cx=W*.5;cy=conY+H*.34}
+ else{w=mob?Math.min(W*1.0,H*.72):Math.min(W*.62,H*1.35);cx=mob?W*.5:right?W*.695:W*.31;cy=mob?H*.27:H*.5}
  const X=p[k],Y=p[k+1],beat=Math.sin(t*1.7+X*5)*Math.max(0,X+.35)*.035;
  T[0]=cx+X*w+Math.sin(t*1.3+a*6.3)*2.2;T[1]=cy+(Y+(s===6?0:beat))*w+Math.sin(t*1.1+b*6.3)*2.2+Math.sin(t*.6)*6;
  T[2]=p[k+2];T[3]=p[k+3];T[4]=p[k+4];T[5]=.94+c*.12};
